@@ -22,8 +22,8 @@ h1{font-weight:700;font-size:clamp(2.1rem,4.8vw,4.8rem);line-height:1;letter-spa
 fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px;padding:0}
 .seg{display:flex;flex-wrap:wrap;gap:6px}
 .seg label{position:relative}.seg input{position:absolute;opacity:0;inset:0}
-.seg span{display:flex;align-items:center;min-height:44px;padding:0 18px;background:var(--mist);border-radius:6px;font-weight:600;cursor:pointer}
-.seg input:checked+span{background:var(--blue);color:#fff}
+.seg :is(span,button){display:flex;align-items:center;min-height:44px;padding:0 18px;border:0;background:var(--mist);color:inherit;border-radius:6px;font:inherit;font-weight:600;cursor:pointer}
+.seg :is(input:checked+span,[aria-pressed=true]){background:var(--blue);color:#fff}
 .seg input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
 
 /* Games */

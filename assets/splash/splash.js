@@ -1,12 +1,9 @@
 /* Moist Apps splash screen.
-   Plays once per visit (browser session). Add ?splash to the address to replay it.
+   Plays every time the page loads, except for visitors who ask for reduced motion.
+   Add ?splash to the address to play it for them too.
    Load it in <head> with a plain <script src>, so the page never flashes first. */
 (function () {
-  var KEY = 'moist-splash-seen';
-  var replay = /[?&]splash\b/.test(location.search);
-  var seen = false;
-  try { seen = !!sessionStorage.getItem(KEY); sessionStorage.setItem(KEY, '1'); } catch (e) {}
-  if (!replay && (seen || matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]splash\b/.test(location.search)) return;
 
   var root = document.documentElement;
   var base = document.currentScript.src.replace(/[^/]*$/, '');

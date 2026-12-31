@@ -40,17 +40,20 @@ document.querySelectorAll('[name=where]').forEach(r => {
   function apply() { games.forEach(li => { li.hidden = !fits(li); }); }
 });
 
-/* Sort: newest first is the order written in index.html, so equal dates keep that order. */
+/* Sort: the list is written newest first in index.html. Pressing the chosen button again flips it. */
 const list = document.getElementById('games'), title = li => li.querySelector('h2 img').alt;
-const orders = {
-  date: (a, b) => b.dataset.date.localeCompare(a.dataset.date),
-  name: (a, b) => title(a).localeCompare(title(b)),
+const sorts = {
+  date: { order: [...games], labels: ['Newest first', 'Oldest first'] },
+  name: { order: [...games].sort((a, b) => title(a).localeCompare(title(b))), labels: ['A to Z', 'Z to A'] },
 };
-document.querySelectorAll('[name=sort]').forEach(r => {
-  const apply = () => list.append(...[...games].sort(orders[r.value]));
-  r.addEventListener('change', apply);
-  if (r.checked && r.value !== 'date') apply();
-});
+const sortButtons = document.querySelectorAll('[data-sort]');
+sortButtons.forEach(b => b.addEventListener('click', () => {
+  const sort = sorts[b.dataset.sort];
+  sort.flipped = b.getAttribute('aria-pressed') === 'true' && !sort.flipped;
+  b.textContent = sort.labels[+sort.flipped];
+  sortButtons.forEach(o => o.setAttribute('aria-pressed', o === b));
+  list.append(...(sort.flipped ? [...sort.order].reverse() : sort.order));
+}));
 
 /* The sign: the site name in blocks, shot down with the ship from Blocks. */
 const FONT = {

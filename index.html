@@ -14,9 +14,9 @@
   <meta property="og:description" content="I make games to learn art and coding.">
   <meta property="og:image" content="https://moistappcreator.github.io/assets/site/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="assets/site/site.css">
-  <script src="assets/splash/splash.js"></script>
-  <script src="assets/site/home.js" defer></script>
+  <link rel="stylesheet" href="assets/site/site.css?v=3">
+  <script src="assets/splash/splash.js?v=3"></script>
+  <script src="assets/site/home.js?v=3" defer></script>
 </head>
 <body>
 <header id="arcade">
@@ -43,8 +43,8 @@
     <fieldset>
       <legend>Sort by</legend>
       <div class="seg">
-        <label><input type="radio" name="sort" value="date" checked><span>Date released</span></label>
-        <label><input type="radio" name="sort" value="name"><span>A to Z</span></label>
+        <button type="button" data-sort="date" aria-pressed="true">Newest first</button>
+        <button type="button" data-sort="name" aria-pressed="false">A to Z</button>
       </div>
     </fieldset>
     </div>
