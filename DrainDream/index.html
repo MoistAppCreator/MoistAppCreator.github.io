@@ -1,28 +1,38 @@
 <!DOCTYPE html>
-<html lang="en-us">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity WebGL Player | Quest Dream</title>
-  </head>
-  <body style="text-align: center">
-    <h3>Give it a moment to load for the first time you play.</h3>
-    <br>
-    <br>
-    <canvas id="unity-canvas" width=1920 height=1080 style="width: 1920px; height: 1080px; background: #231F20"></canvas>
-    <script src="Build/html.loader.js"></script>
-    <script>
-      createUnityInstance(document.querySelector("#unity-canvas"), {
-        dataUrl: "Build/html.data",
-        frameworkUrl: "Build/html.framework.js",
-        codeUrl: "Build/html.wasm",
-        streamingAssetsUrl: "StreamingAssets",
-        companyName: "Moist Apps",
-        productName: "Quest Dream",
-        productVersion: "1.2",
-        // matchWebGLToCanvasSize: false, // Uncomment this to separately control WebGL canvas render size and DOM element size.
-        // devicePixelRatio: 1, // Uncomment this to override low DPI rendering on high DPI displays.
-      });
-    </script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drain Dream | Moist Apps</title>
+  <link rel="icon" href="../moistapps_icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site/play.css">
+  <script src="Build/html.loader.js"></script>
+</head>
+<body style="--r:16/9">
+<nav class="playbar" aria-label="Main">
+  <a href="../index.html">All games</a>
+  <h1 class="name">Drain Dream</h1>
+  <button type="button" id="full">Fullscreen</button>
+</nav>
+<main class="stage">
+  <canvas id="unity-canvas"></canvas>
+  <div class="wait" id="wait" role="status"><span>Loading. The first time takes a moment.</span><progress id="progress" max="1" value="0" aria-label="Loading"></progress></div>
+</main>
+<script>
+  createUnityInstance(document.getElementById("unity-canvas"), {
+    dataUrl: "Build/html.data",
+    frameworkUrl: "Build/html.framework.js",
+    codeUrl: "Build/html.wasm",
+    streamingAssetsUrl: "StreamingAssets",
+    companyName: "Moist Apps",
+    productName: "Quest Dream",      // the build's own name: saves are stored under it
+    productVersion: "1.2",
+  }, p => { document.getElementById("progress").value = p; })
+    .then(game => {
+      document.getElementById("wait").hidden = true;
+      document.getElementById("full").onclick = () => game.SetFullscreen(1);
+    })
+    .catch(err => { document.getElementById("wait").textContent = "Drain Dream could not load: " + err; });
+</script>
+</body>
 </html>

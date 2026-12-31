@@ -1,0 +1,6 @@
+#gameCanvas{touch-action:none;outline:2px solid #fff;outline-offset:-2px}
+.game-menu-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center;background:#000c}
+.game-menu-overlay h2{margin:0;font-size:clamp(36px,9vw,88px);line-height:1}
+.game-menu-overlay p{margin:0}
+.game-menu-overlay button{min-height:56px;padding:0 26px;border:2px solid #fff;background:#000;color:#fff;font:inherit;font-size:24px;cursor:pointer}
+.game-menu-overlay button:hover,.game-menu-overlay button:focus-visible{background:#fff;color:#000}

@@ -1,0 +1,9 @@
+# Editor files
+.vs/
+
+# Private: never publish
+BUP/
+
+# Drafts and drop-off folder
+_designs/
+_TOADD/

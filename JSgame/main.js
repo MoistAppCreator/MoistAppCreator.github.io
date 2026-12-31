@@ -20,6 +20,11 @@ let gameRunning = false;
 let enemiesDirection = 1;
 let enemiesSpeed = 1;
 
+//fixed time step, so the game runs at the same speed on every monitor
+const STEP = 1000 / 60;
+let lastFrame = 0;
+let lag = 0;
+
 //ui
 const ui = new uiController(canvas, "uiConfig.json");
 
@@ -70,6 +75,8 @@ function initializeGame() {
         }
     }
 
+    enemiesDirection = 1;
+    playerLeft = playerRight = playerShoot = false;
     gameOver = false;
     win = false;
     gameMenu.style.display = 'none';
@@ -145,18 +152,18 @@ function checkCollisions() {
         if (!bullet.active){
             return;
         };
-        enemies.forEach(enemy => {
-            if (
-                enemy.active &&
-                bullet.x < enemy.x + enemy.width &&
-                bullet.x + bullet.width > enemy.x &&
-                bullet.y < enemy.y + enemy.height &&
-                bullet.y + bullet.height > enemy.y
-            ) {
-                bullet.active = false;
-                enemy.active = false;
-            }
-        });
+        //one bullet takes out one enemy
+        const hit = enemies.find(enemy =>
+            enemy.active &&
+            bullet.x < enemy.x + enemy.width &&
+            bullet.x + bullet.width > enemy.x &&
+            bullet.y < enemy.y + enemy.height &&
+            bullet.y + bullet.height > enemy.y
+        );
+        if (hit) {
+            bullet.active = false;
+            hit.active = false;
+        }
     });
 
     enemies.forEach(enemy => {
@@ -211,16 +218,21 @@ function applyPlayerActions(){
     }
 }
 
-function update() {
+function update(now) {
     if (gameOver || win || !gameRunning) return;
 
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    lag += Math.min(now - lastFrame, 100);
+    lastFrame = now;
+    while (lag >= STEP && !gameOver && !win) {
+        lag -= STEP;
+        applyPlayerActions();
+        movePlayer();
+        moveBullet();
+        moveEnemies();
+        checkCollisions();
+    }
 
-    applyPlayerActions();
-    movePlayer();
-    moveBullet();
-    moveEnemies();
-    checkCollisions();
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
 
     drawPlayer();
     drawBullet();
@@ -239,11 +251,15 @@ function restartGame() {
     }
     gameRunning = true;
     initializeGame();
-    update();
+    lag = 0;
+    lastFrame = performance.now();
+    requestAnimationFrame(update);
 }
 
 // Input handling
 document.addEventListener('keydown', e => {
+    const playing = gameRunning && !gameOver && !win;
+    if (playing && ['ArrowLeft', 'ArrowRight', ' '].includes(e.key)) e.preventDefault(); //no page scrolling
     if (e.key === 'ArrowLeft') {
         playerLeft = true;
     } else if (e.key === 'ArrowRight') {
@@ -262,8 +278,18 @@ document.addEventListener('keyup', e => {
     }
 });
 restartButton.addEventListener('click', restartGame);
+window.addEventListener('blur', () => { playerLeft = playerRight = playerShoot = false; });
 
-update();
+// Touch: drag to move, shoots while held
+function touchMove(e) {
+    if (e.pointerType === 'mouse' || !player || !e.buttons) return;
+    const rect = canvas.getBoundingClientRect();
+    player.x = (e.clientX - rect.left) * canvas.width / rect.width - player.width / 2;
+    playerShoot = true;
+}
+canvas.addEventListener('pointerdown', touchMove);
+canvas.addEventListener('pointermove', touchMove);
+['pointerup', 'pointercancel'].forEach(type => canvas.addEventListener(type, () => { playerShoot = false; }));
 
 // // Load the shooting sound
 // const shootSound = new Audio('assets/shoot.mp3');

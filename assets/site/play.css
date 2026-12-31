@@ -1,0 +1,14 @@
+/* Frame for the browser games: a slim bar, then the game as large as the window allows.
+   Each page sets --r (width / height) on <body>. */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#000;color:#fff;font:600 16px/1.4 system-ui,sans-serif}
+.playbar{height:48px;display:flex;align-items:center;gap:20px;padding:0 16px;background:#0b57d0}
+.playbar a,.playbar button{min-height:44px;display:flex;align-items:center;color:#fff;background:none;border:0;padding:0;font:inherit;text-decoration:none;cursor:pointer}
+.playbar :is(a,button):hover{text-decoration:underline;text-underline-offset:4px}
+.playbar :focus-visible{outline:3px solid #ffab00;outline-offset:3px}
+.playbar .name{margin:0 auto;font:inherit}
+.stage,.webgl-content.stage{position:relative;inset:auto;transform:none;-webkit-transform:none;margin:0 auto;width:min(100vw,calc((100dvh - 48px)*var(--r)));aspect-ratio:var(--r)}
+.stage #unityContainer,.stage canvas{width:100%;height:100%;display:block}
+.wait{position:absolute;inset:0;display:grid;place-content:center;gap:14px;text-align:center;pointer-events:none}
+.wait progress{width:min(300px,70vw);height:12px;accent-color:#ffab00}
+.wait[hidden]{display:none}

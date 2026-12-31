@@ -1,28 +1,26 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <link rel="shortcut icon" href="../moistapps_icon.png" type="image/x-icon" />
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Simple Invaders Clone</title>
-        <link rel="stylesheet" href="../style.css">
-    </head>
-    <body>
-        <h1 id="linkbar">
-            <a href="../index.html"> <img id = "headerimg" src = "../moistapps_logo.png"> </a>
-        </h1>
-        <h1 id="linkbarlinks">
-            <a  href="../index.html">Home</a>  &emsp; <a href="../releasebuildspage.html">Releases</a> &emsp; <a href="../betabuildspage.html">Betas</a> &emsp;
-        </h1>
-        <div class="canvas-container">
-            <canvas id="gameCanvas"></canvas>
-            <div id="gameMenu" class="game-menu-overlay">
-                <h2 id="gameMenuText"></h2>
-                <button id="restartButton">Start Game</button>
-            </div>
-        </div>
-        <footer id="footer" > Copyright&copy; Moist Apps &emsp; (MoistAppsOfficial at gmail.com) &emsp;<a href="privacynotice.html"> Privacy Policy</a> </footer>
-        <script type="module" src="main.js" defer></script>
-        <script type="module" src="uiController.js" defer></script>
-    </body>
-    </html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blocks | Moist Apps</title>
+  <link rel="icon" href="../moistapps_icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site/play.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body style="--r:4/3">
+<nav class="playbar" aria-label="Main">
+  <a href="../index.html">All games</a>
+  <h1 class="name">Blocks</h1>
+</nav>
+<main class="stage">
+  <canvas id="gameCanvas"></canvas>
+  <div id="gameMenu" class="game-menu-overlay">
+    <h2 id="gameMenuText">Blocks</h2>
+    <p>Arrow keys to move, space to shoot. On a phone, touch and drag.</p>
+    <button type="button" id="restartButton">Start Game</button>
+  </div>
+</main>
+</body>
+</html>

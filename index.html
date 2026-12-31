@@ -1,24 +1,179 @@
 <!DOCTYPE html>
-	<html>
-		<head>
-			<link rel="shortcut icon" href="moistapps_icon.png" type="image/x-icon" />
-			<meta charset="utf-8">
-			<meta name="viewport" content="width=device-width, initial-scale=1">
-			<title>Moist Apps</title>
-			<link rel="stylesheet" type="text/css" href="style.css" />
-		</head>
-		<body>
-			<h1 id="linkbar">
-				<a href="index.html"> <img id = "headerimg" src = "moistapps_logo.png"> </a>
-			</h1>
-			<h1 id="linkbarlinks">
-				<a id="linkbarcurrentpage" href="index.html">Home</a>  &emsp; <a href="releasebuildspage.html">Releases</a> &emsp; <a href="betabuildspage.html">Betas</a> &emsp;
-			</h1>
-			<div id = "mainbodytext">
-				<p>I make apps to learn art and coding.</p>
-				<p>When you get a chance, play a game and drop me an email.</p>
-				<p>Email address is at the bottom of the page.</p>
-			</div>
-			<footer id="footer" > Copyright&copy; Moist Apps &emsp; (MoistAppsOfficial at gmail.com) &emsp;<a href="privacynotice.html"> Privacy Policy</a> </footer>
-		</body>
-	</html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moist Apps: games to play in your browser and on Windows</title>
+  <meta name="description" content="I make games to learn art and coding. Play Floatily, Drain Dream, Code Sprint and more.">
+  <meta name="theme-color" content="#0b57d0">
+  <link rel="canonical" href="https://moistappcreator.github.io/">
+  <link rel="icon" href="moistapps_icon.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://moistappcreator.github.io/">
+  <meta property="og:title" content="Moist Apps">
+  <meta property="og:description" content="I make games to learn art and coding.">
+  <meta property="og:image" content="https://moistappcreator.github.io/assets/site/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/site/site.css">
+  <script src="assets/splash/splash.js"></script>
+  <script src="assets/site/home.js" defer></script>
+</head>
+<body>
+<header id="arcade">
+  <nav class="bar" aria-label="Main">
+    <button type="button" id="again">Reset blocks</button>
+    <a href="#games">Games</a>
+    <a href="mailto:MoistAppsOfficial@gmail.com">Email</a>
+  </nav>
+  <canvas tabindex="0" role="application" aria-label="Moist Apps spelled in blocks. Move with the left and right arrow keys, shoot with space."></canvas>
+  <p class="hint" id="hint">Move and click to shoot the sign</p>
+</header>
+<main>
+  <div class="intro">
+    <h1>I make games to learn art and coding.</h1>
+    <fieldset>
+      <legend>Where do you want to play?</legend>
+      <div class="seg">
+        <label><input type="radio" name="where" value="" checked><span>Anywhere</span></label>
+        <label><input type="radio" name="where" value="browser"><span>Browser</span></label>
+        <label><input type="radio" name="where" value="windows"><span>Windows</span></label>
+      </div>
+    </fieldset>
+  </div>
+  <ul class="games" id="games">
+    <li id="floatily" data-where="browser">
+      <a class="shot" href="Floatily/index.html" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/floatily.webp" src="assets/site/previews/floatily.mp4"></video></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/floatily.webp" alt="Floatily" width="760" height="382"></h2>
+        <p>Build a river out of tiles, launch boats and sell their cargo before the upkeep eats all your coins.</p>
+        <div class="acts">
+          <a class="btn" href="Floatily/index.html">Play Floatily</a>
+        </div>
+      </div>
+    </li>
+    <li id="eldurret" data-where="windows">
+      <div class="media">
+        <a class="shot" href="https://moist-apps.itch.io/eldurret" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/eldurret.webp" src="assets/site/previews/eldurret.mp4"></video></a>
+        <div class="strip" role="group" aria-label="Eldurret screenshots">
+          <button type="button" aria-pressed="true"><img src="assets/site/shots/eldurret/promo-thumb.webp" alt="Animated promo" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/eldurret/1.webp"><img src="assets/site/shots/eldurret/1-thumb.webp" alt="Turrets firing at a swarm" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/eldurret/2.webp"><img src="assets/site/shots/eldurret/2-thumb.webp" alt="Choosing a reward" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/eldurret/3.webp"><img src="assets/site/shots/eldurret/3-thumb.webp" alt="Plinko bonus game" width="426" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/eldurret/4.webp"><img src="assets/site/shots/eldurret/4-thumb.webp" alt="Choosing a bot" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/eldurret/5.webp"><img src="assets/site/shots/eldurret/5-thumb.webp" alt="Main menu" width="427" height="240" loading="lazy"></button>
+        </div>
+      </div>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/eldurret.webp" alt="Eldurret" width="800" height="400" loading="lazy"></h2>
+        <p>You place the turrets, and the turrets do all the shooting. Stay alive as long as you can.</p>
+        <div class="acts">
+          <a class="btn" href="https://moist-apps.itch.io/eldurret">Get it on itch.io</a>
+          <a class="btn" href="https://www.youtube.com/watch?v=H4HrT3Bs5Ao">Watch the trailer</a>
+        </div>
+      </div>
+    </li>
+    <li id="rock-wrecker" data-where="windows">
+      <div class="media">
+        <a class="shot" href="https://store.steampowered.com/app/2063290/Rock_Wrecker/" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/rock-wrecker.webp" src="assets/site/previews/rock-wrecker.mp4"></video></a>
+        <div class="strip" role="group" aria-label="Rock Wrecker screenshots">
+          <button type="button" aria-pressed="true"><img src="assets/site/shots/rock-wrecker/promo-thumb.webp" alt="Animated promo" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/rock-wrecker/1.webp"><img src="assets/site/shots/rock-wrecker/1-thumb.webp" alt="Matching four rocks, then escaping" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/rock-wrecker/2.webp"><img src="assets/site/shots/rock-wrecker/2-thumb.webp" alt="Map with hundreds of levels" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/rock-wrecker/3.webp"><img src="assets/site/shots/rock-wrecker/3-thumb.webp" alt="Opening loot" width="427" height="240" loading="lazy"></button>
+        </div>
+      </div>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/rock-wrecker.webp" alt="Rock Wrecker" width="631" height="420" loading="lazy"></h2>
+        <p>Mine what you can and get out with the loot.</p>
+        <div class="acts">
+          <a class="btn" href="https://store.steampowered.com/app/2063290/Rock_Wrecker/">Get it on Steam</a>
+          <a class="btn" href="https://moist-apps.itch.io/rock-wrecker">Get it on itch.io</a>
+          <a class="btn" href="https://www.youtube.com/watch?v=E_JO4Te2-2g">Watch the trailer</a>
+        </div>
+      </div>
+    </li>
+    <li id="drain-dream" data-where="browser">
+      <div class="media">
+        <a class="shot" href="DrainDream/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/drain-dream.webp" alt="" loading="lazy"></a>
+        <div class="strip" role="group" aria-label="Drain Dream screenshots">
+          <button type="button" aria-pressed="true"><img src="assets/site/shots/drain-dream/promo-thumb.webp" alt="How to play" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/drain-dream/1.webp"><img src="assets/site/shots/drain-dream/1-thumb.webp" alt="Enemies to look out for" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/drain-dream/2.webp"><img src="assets/site/shots/drain-dream/2-thumb.webp" alt="Four slimes to unlock" width="135" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/drain-dream/3.webp"><img src="assets/site/shots/drain-dream/3-thumb.webp" alt="Five bosses to fight" width="135" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/drain-dream/4.webp"><img src="assets/site/shots/drain-dream/4-thumb.webp" alt="Green Slime" width="135" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/drain-dream/5.webp"><img src="assets/site/shots/drain-dream/5-thumb.webp" alt="Ice Slime" width="135" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/drain-dream/6.webp"><img src="assets/site/shots/drain-dream/6-thumb.webp" alt="Galaxy Slime" width="135" height="240" loading="lazy"></button>
+        </div>
+      </div>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/drain-dream.webp" alt="Drain Dream" width="429" height="420" loading="lazy"></h2>
+        <p>Place tiles to guide the hero to the exit in this action puzzle game.</p>
+        <div class="acts">
+          <a class="btn" href="DrainDream/index.html">Play Drain Dream</a>
+          <a class="btn" href="https://moist-apps.itch.io/drain-dream">See it on itch.io</a>
+        </div>
+      </div>
+    </li>
+    <li id="code-sprint" data-where="browser">
+      <a class="shot" href="RobotRunner/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/code-sprint.webp" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/code-sprint.webp" alt="Code Sprint" width="670" height="420" loading="lazy"></h2>
+        <p>Memorize the correct path, then run it to the exit on each level.</p>
+        <div class="acts">
+          <a class="btn" href="RobotRunner/index.html">Play Code Sprint</a>
+        </div>
+      </div>
+    </li>
+    <li id="strat-and-match" data-where="browser">
+      <a class="shot" href="StratandMatch/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/strat-and-match.webp" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/strat-and-match.webp" alt="Strat and Match" width="306" height="247" loading="lazy"></h2>
+        <p>A strategy game about completing patterns, Bejeweled style.</p>
+        <div class="acts">
+          <a class="btn" href="StratandMatch/index.html">Play Strat and Match</a>
+        </div>
+      </div>
+    </li>
+    <li id="asteroid-game" data-where="windows">
+      <a class="shot whole" href="AsteroidsGame/Asteroids.zip" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/asteroid-game.webp" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/asteroid-game.webp" alt="Asteroid Game" width="463" height="420" loading="lazy"></h2>
+        <p>An asteroids clone I made to learn Firebase and GML.</p>
+        <div class="acts">
+          <a class="btn" href="AsteroidsGame/Asteroids.zip">Download the zip</a>
+          <a class="btn" href="AsteroidsGame/Asteroids.exe">Download the installer</a>
+        </div>
+      </div>
+    </li>
+    <li id="blocks" data-where="browser">
+      <a class="shot whole" href="JSgame/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/blocks.svg" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/blocks.svg" alt="Blocks" width="520" height="87" loading="lazy"></h2>
+        <p>An invaders clone I made to learn JavaScript.</p>
+        <div class="acts">
+          <a class="btn" href="JSgame/index.html">Play Blocks</a>
+        </div>
+      </div>
+    </li>
+    <li id="map-maker" data-where="browser windows">
+      <a class="shot" href="RobotRunnerMapMaker/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/map-maker.webp" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/map-maker.webp" alt="Code Sprint Map Maker" width="507" height="420" loading="lazy"></h2>
+        <p>A tool I made to build Code Sprint levels faster.</p>
+        <div class="acts">
+          <a class="btn" href="RobotRunnerMapMaker/index.html">Open the map maker</a>
+          <a class="btn" href="RobotRunnerMapMakerDL/CodeSprintMapMaker.zip">Download it</a>
+        </div>
+      </div>
+    </li>
+  </ul>
+</main>
+<footer class="foot">
+  <strong>Play a game and drop me an email.</strong>
+  <a href="mailto:MoistAppsOfficial@gmail.com">MoistAppsOfficial@gmail.com</a>
+  <a href="https://www.youtube.com/@moistapps3710">YouTube</a>
+  <a href="privacynotice.html">Privacy policy</a>
+  <span>© Moist Apps</span>
+</footer>
+</body>
+</html>

@@ -6,17 +6,8 @@ class uiController {
         this.containers = [];
         this.loadJson(jsonFilePath);
 
-        // Define buttons
-        this.buttons = [
-            {
-                x: 300,
-                y: 150,
-                width: 200,
-                height: 50,
-                text: "Click Me!",
-                onClick: () => alert("Button clicked!"),
-            },
-        ];
+        // Buttons to draw on the canvas: { x, y, width, height, text, onClick }
+        this.buttons = [];
 
         // Attach event listener for clicks
         this.canvas.addEventListener("mousedown", (event) => this.handleClick(event));
@@ -77,8 +68,8 @@ class uiController {
     // Handle click events
     handleClick(event) {
         const rect = this.canvas.getBoundingClientRect();
-        const mouseX = event.clientX - rect.left;
-        const mouseY = event.clientY - rect.top;
+        const mouseX = (event.clientX - rect.left) * this.canvas.width / rect.width;
+        const mouseY = (event.clientY - rect.top) * this.canvas.height / rect.height;
 
         this.buttons.forEach((button) => {
             if (

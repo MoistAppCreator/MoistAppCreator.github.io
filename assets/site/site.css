@@ -1,0 +1,75 @@
+/* Shared by the home page, privacy notice, test builds and 404. */
+@font-face{font-family:Instrument;src:url(instrument-sans.woff2);font-weight:400 700;font-display:swap}
+:root{--blue:#0b57d0;--sky:#9beafc;--sun:#ffab00;--ink:#0b1a2b;--mist:#e8eff9;--gutter:clamp(16px,3.4vw,56px)}
+*{box-sizing:border-box;margin:0}
+html{background:#fff;color:var(--ink);font:400 1.125rem/1.5 Instrument,system-ui,sans-serif;scroll-behavior:smooth}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* Playable sign */
+#arcade{position:relative;background:var(--blue);color:#fff;height:min(78svh,720px)}
+#arcade canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:none}
+.bar{display:flex;gap:24px;align-items:center;padding:12px var(--gutter);font-weight:600}
+#arcade .bar{position:absolute;z-index:1;top:0;left:0;right:0}
+.bar a,.bar button{min-height:44px;display:flex;align-items:center;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}
+.bar :is(a,button):hover{text-decoration:underline;text-underline-offset:5px}
+.bar :nth-child(2){margin-left:auto}
+.hint{position:absolute;left:0;right:0;bottom:14px;text-align:center;pointer-events:none;transition:opacity .4s}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 60px;align-items:end;padding:clamp(36px,6vw,88px) var(--gutter) clamp(28px,3vw,44px)}
+h1{font-weight:700;font-size:clamp(2.1rem,4.8vw,4.8rem);line-height:1;letter-spacing:-.04em;text-wrap:balance}
+fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px;padding:0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative}.seg input{position:absolute;opacity:0;inset:0}
+.seg span{display:flex;align-items:center;min-height:44px;padding:0 18px;background:var(--mist);border-radius:6px;font-weight:600;cursor:pointer}
+.seg input:checked+span{background:var(--blue);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
+
+/* Games */
+.games{list-style:none;padding:0 var(--gutter) clamp(48px,7vw,110px);display:grid;gap:clamp(44px,5vw,84px)}
+.games li{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center}
+.games li[hidden]{display:none}
+.shot{display:block;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+.shot :is(img,video){width:100%;height:100%;object-fit:cover;display:block}
+.shot.whole :is(img,video){object-fit:contain}
+.shot [hidden]{display:none}
+.shot .still{object-fit:contain}
+/* Screenshot strip: scrolls sideways, a click shows that picture in the main frame */
+.media{min-width:0}
+.strip{display:flex;gap:10px;margin-top:6px;padding:4px 4px 12px;margin-inline:-4px;overflow-x:auto;overscroll-behavior-x:contain;scroll-padding:4px;scrollbar-width:thin;scrollbar-color:var(--blue) var(--mist)}
+.strip button{flex:none;height:120px;padding:0;border:4px solid transparent;border-radius:10px;overflow:hidden;background:#000;cursor:pointer}
+.strip img{height:100%;width:auto;display:block}
+.strip button:hover{border-color:var(--sun)}
+.strip button[aria-pressed=true]{border-color:var(--blue)}
+/* Title bubble: same size for every game, on a background that suits its logo */
+.bubble{width:min(100%,400px);aspect-ratio:2/1;display:grid;place-items:center;padding:14px 22px;overflow:hidden;line-height:0;
+  border:4px solid var(--blue);border-radius:36px;background:var(--bubble,#05070d)}
+.bubble img{width:100%;height:100%;min-height:0;object-fit:contain}
+#floatily{--bubble:#d9f3fb}
+#drain-dream{--bubble:#8fdcf5}
+#strat-and-match{--bubble:#b9d99a}
+#eldurret .bubble{padding:0}
+#eldurret .bubble img{object-fit:cover}
+.games p{margin:22px 0 24px;max-width:36ch;font-size:1.25rem;line-height:1.45;text-wrap:pretty}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:6px;background:var(--sun);color:#231500;font-weight:700;text-decoration:none}
+.btn+.btn{background:var(--mist);color:var(--ink)}
+.btn:hover{background:var(--blue);color:#fff}
+
+.foot{background:var(--blue);color:#fff;padding:clamp(36px,5vw,72px) var(--gutter);display:flex;flex-wrap:wrap;gap:14px 36px;align-items:baseline}
+.foot strong{font-size:clamp(1.8rem,3.6vw,3.4rem);letter-spacing:-.035em;line-height:1.05;flex:1 1 420px;text-wrap:balance}
+
+/* Plain text pages */
+.top{background:var(--blue);color:#fff}
+.page{max-width:820px;margin:auto;padding:clamp(32px,5vw,64px) 20px 80px;overflow-wrap:anywhere}
+.page h1{margin-bottom:20px}.page>*+p{margin-top:16px}
+
+@media(max-width:800px){
+  #arcade{height:58svh}
+  .intro,.games li{grid-template-columns:1fr}
+  .games li{gap:22px}
+  .strip button{height:88px}
+  .bubble{width:min(100%,320px);border-radius:30px}
+  .games p{margin:16px 0 18px;font-size:1.125rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hint{transition:none}}
