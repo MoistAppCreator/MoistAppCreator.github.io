@@ -1,0 +1,72 @@
+/* The Belt: dungeon above, leather below. */
+.view { position: relative; flex: 1; min-height: 0; overflow: hidden; background: #000; }
+.view > canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: manipulation; }
+.danger { position: absolute; inset: 0; pointer-events: none; opacity: 0; box-shadow: inset 0 0 0 6px #ae3737, inset 0 0 60px #ae3737; transition: opacity .3s; } .low .danger { opacity: .8; }
+.plates { position: absolute; inset: 0; pointer-events: none; }
+.plate { line-height: 18px; } .plates .plate { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; min-width: 84px; min-height: 44px; padding: 4px 6px; background: #0b0605d9; border: 2px solid #0000; white-space: nowrap; pointer-events: auto; }
+.plates .plate:hover { background: #331b0b; } .plate.next { border-color: var(--gold); } .plate small { display: flex; justify-content: space-between; align-self: stretch; gap: 14px; color: #b4b8ae; } .plate .when { color: var(--cream); } .plate.next .when { color: var(--gold); }
+.mini { width: 100%; height: 6px; background: #4e374e; margin: 2px 0; overflow: hidden; } .mini i { display: block; height: 100%; background: var(--red); transform-origin: 0 50%; transform: scaleX(var(--v)); transition: transform .25s; }
+.plate.king { min-width: 220px; } .king .mini { height: 10px; }
+.top { position: absolute; left: calc(12px + var(--sl)); right: calc(116px + var(--sr)); top: calc(10px + var(--st)); display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; pointer-events: none; } .fighting .top { right: calc(12px + var(--sr)); }
+.queue { display: flex; align-items: center; gap: 5px; } .q { padding: 3px; background: #0b0605cc; line-height: 0; } .q.you { background: var(--cream); } .qh { background: #0b0605cc; padding: 3px 8px; white-space: nowrap; } .qh + .q { outline: 2px solid var(--gold); }
+.fxs { display: flex; gap: 6px; pointer-events: auto; margin-left: auto; } .fx { position: relative; display: grid; place-items: center; width: 52px; height: 48px; background: #0b0605cc; } .fx b { position: absolute; right: 3px; bottom: 0; text-shadow: 2px 0 #000, -2px 0 #000, 0 2px #000, 0 -2px #000; }
+.minimap { position: absolute; right: calc(10px + var(--sr)); top: calc(10px + var(--st)); padding: 4px; background: #0b0605d9; border: 2px solid var(--brown); min-width: 44px; min-height: 44px; } .minimap:hover { border-color: var(--tan); } .fighting .minimap { display: none; }
+.ahead { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; pointer-events: none; }
+.use { pointer-events: auto; display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 4px 20px 4px 14px; background: #714e34; border: 3px solid; border-color: #cc8e4c #331b0b #331b0b #cc8e4c; } .use:hover { background: #855c3e; } .use:active { border-color: #331b0b #cc8e4c #cc8e4c #331b0b; }
+
+.log { flex: none; height: 56px; padding: 6px 12px; line-height: 22px; text-align: center; background: var(--black); overflow: hidden; } .log span { display: block; height: 22px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } .log:hover { background: #180d09; } #game .log:focus-visible { outline-offset: -4px; }
+.log.long .old { display: none; } #game .log.long .new { height: 100%; white-space: normal; text-wrap: balance; }
+.when i { font-style: normal; } .log .old { opacity: .72; } .log .good { color: #9be3a5; } .log .hurt { color: #ff9a86; } .log .rare { color: #ffd95e; }
+
+.band { position: relative; flex: none; height: calc(188px + var(--sb)); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px calc(20px + var(--sr)) calc(10px + var(--sb)) calc(20px + var(--sl)); background: var(--leather) 0 0 / 96px 96px; image-rendering: pixelated; }
+.stitch { position: absolute; left: 0; right: 0; top: 0; height: 14px; border-top: 3px solid #a26134; background: repeating-linear-gradient(90deg, #331b0b 0 14px, #0000 14px 22px) 0 5px / 100% 4px no-repeat; }
+.stitch i { position: absolute; left: 0; top: 5px; height: 4px; width: calc(var(--v) * 100%); background: repeating-linear-gradient(90deg, var(--gold) 0 14px, #0000 14px 22px); }
+.flask { position: relative; flex: none; } .flask canvas { width: 144px; height: 156px; } .flask b { position: absolute; inset: 78px 0 auto; text-align: center; font-size: 32px; line-height: 32px; text-shadow: 2px 0 #21110b, -2px 0 #21110b, 0 2px #21110b, 0 -2px #21110b; } .flask small { display: block; font-size: 16px; line-height: 20px; }
+.low .flask b { color: var(--gold); } .low .flask canvas { animation: throb .8s steps(2) infinite; } @keyframes throb { 50% { transform: translateY(3px); } }
+.gear { display: flex; gap: 8px; } .gear button, .buckle, .pot, .sys { background: #331b0b; border: 3px solid; border-color: #21110b #714e34 #a26134 #21110b; }
+.gear button { display: grid; justify-items: center; align-content: center; gap: 8px; width: 88px; height: 108px; } .gear button > span { display: flex; align-items: center; gap: 6px; } .slot { line-height: 0; } .spd.bad { color: #ff9a86; }
+.gear button:hover, .buckle:hover, button.pot:hover, .sys:hover { background: #45260f; }
+.buckle { border-color: var(--gold) #cc8e4c #a26134 var(--gold); border-width: 6px; width: 92px; height: 108px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; } .buckle .lvl { font-size: 32px; line-height: 32px; color: var(--gold); }
+.pots { display: grid; grid-template-columns: repeat(6, 60px); gap: 6px; } .pot { position: relative; display: grid; place-items: center; width: 100%; height: 92px; border-top-color: #0b0605; } .pot u { position: absolute; left: 4px; right: 4px; bottom: 3px; height: 4px; } .pot.empty { opacity: .55; } .pot.wait .ic { opacity: .45; }
+.gear button[data-rare="1"], .pot[data-rare="1"] { border-bottom-color: #929992; } .gear button[data-rare="2"], .pot[data-rare="2"] { border-color: #f3e2b1; } .gear button[data-rare="3"], .pot[data-rare="3"] { border-color: #5fb7f3; } .gear button[data-rare="4"], .pot[data-rare="4"] { border-color: #f7c439; }
+.pouch { display: grid; grid-template-columns: 50px 50px; gap: 6px; } .sys { height: 52px; display: flex; align-items: center; justify-content: center; } .coin { grid-column: span 2; gap: 8px; }
+.moves { width: 192px; flex: none; } .pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; } .mv, .esc { min-height: 52px; background: #714e34; border: 3px solid; border-color: #cc8e4c #331b0b #331b0b #cc8e4c; } .mv { display: grid; place-items: center; min-width: 44px; } .mv:hover, button.esc:hover { background: #855c3e; } .mv:active, button.esc:active { border-color: #331b0b #cc8e4c #cc8e4c #331b0b; }
+.flee { display: grid; gap: 6px; } .esc { width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 18px; } .esc small { color: #ffe3a0; } p.esc { background: none; border: 3px dashed #331b0b; color: #d9c494; } p.esc small { color: #d9c494; }
+
+@media (min-width: 761px) and (min-height: 561px) { .fs2 .log { height: 72px; font-size: 24px; line-height: 30px; } .fs2 .log span { height: 30px; } .fs2 #tip { font-size: 24px; line-height: 30px; max-width: 420px; } }
+@media (min-width: 1700px) and (min-height: 900px) { /* a big screen gets a bigger belt */
+  .band { height: calc(224px + var(--sb)); padding-left: calc(48px + var(--sl)); padding-right: calc(48px + var(--sr)); font-size: 24px; line-height: 28px; } .flask canvas { width: 168px; height: 182px; } .flask b { top: 90px; font-size: 40px; line-height: 40px; } .flask small { font-size: 24px; line-height: 26px; }
+  .gear button { width: 124px; height: 148px; } .gear .slot .ic { --s: 8 !important; } .gear span .ic { --s: 3 !important; } .buckle { width: 132px; height: 148px; } .buckle .lvl { font-size: 48px; line-height: 48px; }
+  .pots { grid-template-columns: repeat(6, 92px); gap: 10px; } .pot { height: 128px; } .pot .ic { --s: 8 !important; } .pouch { grid-template-columns: 76px 76px; } .sys { height: 70px; } .sys .ic { --s: 4 !important; } .moves { width: 270px; } .mv, .esc { min-height: 70px; } .mv .ic { --s: 4 !important; } .esc { line-height: 26px; }
+  .plates .plate, .queue, .log, .use, .fx { font-size: 24px; } .plate { line-height: 26px !important; } .queue .ic { --s: 3 !important; } .qh { padding: 8px 12px; line-height: 26px; } .log { height: 72px; line-height: 30px; } .log span { height: 30px; } .minimap canvas { zoom: 1.5; }
+}
+/* tablets and small windows: slots get their own row */
+@media (min-width: 700px) and (max-width: 1239px) and (min-height: 481px) {
+  .band { height: auto; display: grid; grid-template-columns: auto auto auto 1fr auto; grid-template-areas: "flask gear buckle pouch moves" "flask pots pots pots moves"; gap: 8px 12px; padding-bottom: calc(12px + var(--sb)); } .flask { grid-area: flask; } .gear { grid-area: gear; } .buckle { grid-area: buckle; } .pots { grid-area: pots; grid-template-columns: repeat(6, minmax(44px, 1fr)); } .pouch { grid-area: pouch; justify-self: center; } .moves { grid-area: moves; width: 168px; align-self: stretch; } .pad, .flee { height: 100%; }
+  .flask canvas { width: 120px; height: 130px; } .flask b { top: 64px; } .gear button { width: 76px; height: 92px; gap: 4px; } .gear .slot .ic { --s: 4 !important; } .buckle { width: 80px; height: 92px; } .pot { height: 60px; } .pot .ic { --s: 4 !important; } .sys { height: 44px; }
+}
+/* phone upright: the dungeon keeps at least half */
+@media (max-width: 699px) {
+  .top { left: 8px; right: 112px; flex-direction: column; align-items: flex-start; gap: 6px; } .fighting .top { right: 8px; } .fxs { margin: 0; } .fx { width: 46px; height: 44px; background: #0b0605cc; }
+  .when i { display: none; } .queue { gap: 4px; } .qh { padding: 3px 6px; } .plates .plate { min-width: 78px; padding: 2px 3px; } .plate small { gap: 5px; } .minimap { right: 8px; top: calc(8px + var(--st)); }
+  .log { height: 50px; padding: 3px 8px; }
+  .band { height: auto; display: grid; grid-template-columns: 72px 1fr 1fr 74px; grid-template-areas: "flask gear gear buckle" "pots pots pots pots" "moves moves pouch pouch"; gap: 6px; padding: 18px 8px calc(8px + var(--sb)); }
+  .flask { grid-area: flask; } .flask canvas { width: 72px; height: 78px; } .flask b { top: 35px; font-size: 24px; line-height: 22px; } .flask small { line-height: 16px; }
+  .gear { grid-area: gear; } .gear button { flex: 1; width: auto; height: 78px; gap: 4px; } .gear .slot .ic { --s: 4 !important; } .buckle { grid-area: buckle; width: 74px; height: 78px; border-width: 4px; gap: 0; } .buckle .lvl { font-size: 24px; line-height: 26px; }
+  .pots { grid-area: pots; grid-template-columns: repeat(6, 1fr); gap: 4px; } .pot { height: 50px; } .pot .ic { --s: 3 !important; }
+  .moves { grid-area: moves; width: auto; } .pad, .flee { gap: 4px; } .mv, .esc { min-height: 46px; } .flee { grid-template-columns: 1fr 1fr; height: 96px; }
+  .pouch { grid-area: pouch; grid-template-columns: 1fr 1fr; gap: 4px; } .sys { height: 46px; }
+  .band { grid-template-columns: 72px 1fr 1fr 74px; } .band { grid-template-areas: "flask gear gear buckle" "pots pots pots pots" "moves moves moves pouch" ; } .pouch { width: 104px; justify-self: end; } .band .moves { margin-right: 34px; }
+}
+@media (max-width: 699px) and (min-height: 760px) {
+  .band { gap: 8px; } .flask canvas { width: 96px; height: 104px; } .band { grid-template-columns: 96px 1fr 1fr 74px; } .flask b { top: 48px; } .flask small { line-height: 20px; } .gear button, .buckle { height: 100px; } .gear .slot .ic { --s: 5 !important; }
+  .pot { height: 60px; } .pot .ic { --s: 4 !important; } .mv, .sys { min-height: 56px; height: 56px; } .flee { height: 116px; } .buckle .lvl { font-size: 32px; line-height: 34px; }
+}
+/* phone on its side: one low strip, the log lies over the view */
+@media (min-width: 560px) and (max-height: 480px) {
+  .top { flex-direction: row; right: calc(112px + var(--sr)); left: calc(8px + var(--sl)); } .fighting .top { right: calc(8px + var(--sr)); } .fxs { margin-left: auto; }
+  .band { height: auto; display: flex; gap: 8px; padding: 18px calc(8px + var(--sr)) calc(6px + var(--sb)) calc(8px + var(--sl)); } .flask canvas { width: 88px; height: 96px; } .flask b { top: 44px; font-size: 24px; line-height: 24px; } .gear button { width: 68px; height: 94px; } .gear .slot .ic { --s: 4 !important; } .buckle { width: 74px; height: 94px; border-width: 4px; }
+  .pots { grid-template-columns: repeat(3, 52px); gap: 4px; } .pot { height: 45px; } .pot .ic { --s: 3 !important; } .pot u { bottom: 1px; } .pouch { width: auto; grid-template-columns: 48px 48px; gap: 4px; } .sys { height: 45px; min-height: 0; } .band .moves { width: 156px; margin: 0; } .pad, .flee { gap: 4px; } .mv, .esc { min-height: 45px; } .flee { display: grid; grid-template-columns: 1fr; height: auto; }
+  .log { height: 44px; padding: 0 12px; line-height: 21px; } .log span { height: 21px; } .ahead { bottom: 6px; }
+}
+.buckle .lvl { position: relative; top: -3px; } /* the digits hang below the line */

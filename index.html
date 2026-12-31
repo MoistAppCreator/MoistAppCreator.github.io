@@ -31,6 +31,7 @@
 <main>
   <div class="intro">
     <h1>I make games to learn art and coding.</h1>
+    <div class="controls">
     <fieldset>
       <legend>Where do you want to play?</legend>
       <div class="seg">
@@ -39,9 +40,38 @@
         <label><input type="radio" name="where" value="windows"><span>Windows</span></label>
       </div>
     </fieldset>
+    <fieldset>
+      <legend>Sort by</legend>
+      <div class="seg">
+        <label><input type="radio" name="sort" value="date" checked><span>Date released</span></label>
+        <label><input type="radio" name="sort" value="name"><span>A to Z</span></label>
+      </div>
+    </fieldset>
+    </div>
   </div>
   <ul class="games" id="games">
-    <li id="floatily" data-where="browser">
+    <li id="goblin-run" data-date="2026-12-31" data-where="browser">
+      <div class="media">
+        <a class="shot" href="GoblinRun/index.html" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/goblin-run.webp" src="assets/site/previews/goblin-run.mp4"></video></a>
+        <div class="strip" role="group" aria-label="Goblin Run screenshots">
+          <button type="button" aria-pressed="true"><img src="assets/site/shots/goblin-run/promo-thumb.webp" alt="Animated promo" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/goblin-run/1.webp"><img src="assets/site/shots/goblin-run/1-thumb.webp" alt="The Goblin King" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/goblin-run/2.webp"><img src="assets/site/shots/goblin-run/2-thumb.webp" alt="Four goblins at once" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/goblin-run/3.webp"><img src="assets/site/shots/goblin-run/3-thumb.webp" alt="A door by torchlight" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/goblin-run/4.webp"><img src="assets/site/shots/goblin-run/4-thumb.webp" alt="The goblin shop" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/goblin-run/5.webp"><img src="assets/site/shots/goblin-run/5-thumb.webp" alt="Leveling up" width="427" height="240" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-full="assets/site/shots/goblin-run/6.webp"><img src="assets/site/shots/goblin-run/6-thumb.webp" alt="Finding treasure" width="427" height="240" loading="lazy"></button>
+        </div>
+      </div>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/goblin-run.webp" alt="Goblin Run" width="800" height="400"></h2>
+        <p>Creep through a goblin den by torchlight, loot what you can and take down the Goblin King.</p>
+        <div class="acts">
+          <a class="btn" href="GoblinRun/index.html">Play Goblin Run</a>
+        </div>
+      </div>
+    </li>
+    <li id="floatily" data-date="2026-12-31" data-where="browser">
       <a class="shot" href="Floatily/index.html" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/floatily.webp" src="assets/site/previews/floatily.mp4"></video></a>
       <div>
         <h2 class="bubble"><img src="assets/site/logos/floatily.webp" alt="Floatily" width="760" height="382"></h2>
@@ -51,7 +81,28 @@
         </div>
       </div>
     </li>
-    <li id="eldurret" data-where="windows">
+    <li id="blocks" data-date="2024-12-06" data-where="browser">
+      <a class="shot whole" href="JSgame/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/blocks.svg" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/blocks.svg" alt="Blocks" width="520" height="87" loading="lazy"></h2>
+        <p>An invaders clone I made to learn JavaScript.</p>
+        <div class="acts">
+          <a class="btn" href="JSgame/index.html">Play Blocks</a>
+        </div>
+      </div>
+    </li>
+    <li id="asteroid-game" data-date="2024-11-16" data-where="windows">
+      <a class="shot whole" href="AsteroidsGame/Asteroids.zip" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/asteroid-game.webp" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/asteroid-game.webp" alt="Asteroid Game" width="463" height="420" loading="lazy"></h2>
+        <p>An asteroids clone I made to learn Firebase and GML.</p>
+        <div class="acts">
+          <a class="btn" href="AsteroidsGame/Asteroids.zip">Download the zip</a>
+          <a class="btn" href="AsteroidsGame/Asteroids.exe">Download the installer</a>
+        </div>
+      </div>
+    </li>
+    <li id="eldurret" data-date="2023-01-08" data-where="windows">
       <div class="media">
         <a class="shot" href="https://moist-apps.itch.io/eldurret" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/eldurret.webp" src="assets/site/previews/eldurret.mp4"></video></a>
         <div class="strip" role="group" aria-label="Eldurret screenshots">
@@ -72,7 +123,7 @@
         </div>
       </div>
     </li>
-    <li id="rock-wrecker" data-where="windows">
+    <li id="rock-wrecker" data-date="2022-07-14" data-where="windows">
       <div class="media">
         <a class="shot" href="https://store.steampowered.com/app/2063290/Rock_Wrecker/" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/site/previews/rock-wrecker.webp" src="assets/site/previews/rock-wrecker.mp4"></video></a>
         <div class="strip" role="group" aria-label="Rock Wrecker screenshots">
@@ -92,7 +143,7 @@
         </div>
       </div>
     </li>
-    <li id="drain-dream" data-where="browser">
+    <li id="drain-dream" data-date="2022-01-10" data-where="browser">
       <div class="media">
         <a class="shot" href="DrainDream/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/drain-dream.webp" alt="" loading="lazy"></a>
         <div class="strip" role="group" aria-label="Drain Dream screenshots">
@@ -114,7 +165,7 @@
         </div>
       </div>
     </li>
-    <li id="code-sprint" data-where="browser">
+    <li id="code-sprint" data-date="2020-12-24" data-where="browser">
       <a class="shot" href="RobotRunner/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/code-sprint.webp" alt="" loading="lazy"></a>
       <div>
         <h2 class="bubble"><img src="assets/site/logos/code-sprint.webp" alt="Code Sprint" width="670" height="420" loading="lazy"></h2>
@@ -124,38 +175,7 @@
         </div>
       </div>
     </li>
-    <li id="strat-and-match" data-where="browser">
-      <a class="shot" href="StratandMatch/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/strat-and-match.webp" alt="" loading="lazy"></a>
-      <div>
-        <h2 class="bubble"><img src="assets/site/logos/strat-and-match.webp" alt="Strat and Match" width="306" height="247" loading="lazy"></h2>
-        <p>A strategy game about completing patterns, Bejeweled style.</p>
-        <div class="acts">
-          <a class="btn" href="StratandMatch/index.html">Play Strat and Match</a>
-        </div>
-      </div>
-    </li>
-    <li id="asteroid-game" data-where="windows">
-      <a class="shot whole" href="AsteroidsGame/Asteroids.zip" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/asteroid-game.webp" alt="" loading="lazy"></a>
-      <div>
-        <h2 class="bubble"><img src="assets/site/logos/asteroid-game.webp" alt="Asteroid Game" width="463" height="420" loading="lazy"></h2>
-        <p>An asteroids clone I made to learn Firebase and GML.</p>
-        <div class="acts">
-          <a class="btn" href="AsteroidsGame/Asteroids.zip">Download the zip</a>
-          <a class="btn" href="AsteroidsGame/Asteroids.exe">Download the installer</a>
-        </div>
-      </div>
-    </li>
-    <li id="blocks" data-where="browser">
-      <a class="shot whole" href="JSgame/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/blocks.svg" alt="" loading="lazy"></a>
-      <div>
-        <h2 class="bubble"><img src="assets/site/logos/blocks.svg" alt="Blocks" width="520" height="87" loading="lazy"></h2>
-        <p>An invaders clone I made to learn JavaScript.</p>
-        <div class="acts">
-          <a class="btn" href="JSgame/index.html">Play Blocks</a>
-        </div>
-      </div>
-    </li>
-    <li id="map-maker" data-where="browser windows">
+    <li id="map-maker" data-date="2020-10-29" data-where="browser windows">
       <a class="shot" href="RobotRunnerMapMaker/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/map-maker.webp" alt="" loading="lazy"></a>
       <div>
         <h2 class="bubble"><img src="assets/site/logos/map-maker.webp" alt="Code Sprint Map Maker" width="507" height="420" loading="lazy"></h2>
@@ -163,6 +183,16 @@
         <div class="acts">
           <a class="btn" href="RobotRunnerMapMaker/index.html">Open the map maker</a>
           <a class="btn" href="RobotRunnerMapMakerDL/CodeSprintMapMaker.zip">Download it</a>
+        </div>
+      </div>
+    </li>
+    <li id="strat-and-match" data-date="2020-07-01" data-where="browser">
+      <a class="shot" href="StratandMatch/index.html" tabindex="-1" aria-hidden="true"><img src="assets/site/previews/strat-and-match.webp" alt="" loading="lazy"></a>
+      <div>
+        <h2 class="bubble"><img src="assets/site/logos/strat-and-match.webp" alt="Strat and Match" width="306" height="247" loading="lazy"></h2>
+        <p>A strategy game about completing patterns, Bejeweled style.</p>
+        <div class="acts">
+          <a class="btn" href="StratandMatch/index.html">Play Strat and Match</a>
         </div>
       </div>
     </li>

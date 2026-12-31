@@ -18,6 +18,7 @@ a{color:inherit}
 
 .intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 60px;align-items:end;padding:clamp(36px,6vw,88px) var(--gutter) clamp(28px,3vw,44px)}
 h1{font-weight:700;font-size:clamp(2.1rem,4.8vw,4.8rem);line-height:1;letter-spacing:-.04em;text-wrap:balance}
+.controls{display:grid;gap:20px}
 fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px;padding:0}
 .seg{display:flex;flex-wrap:wrap;gap:6px}
 .seg label{position:relative}.seg input{position:absolute;opacity:0;inset:0}
@@ -48,8 +49,8 @@ fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px;padding:0}
 #floatily{--bubble:#d9f3fb}
 #drain-dream{--bubble:#8fdcf5}
 #strat-and-match{--bubble:#b9d99a}
-#eldurret .bubble{padding:0}
-#eldurret .bubble img{object-fit:cover}
+:is(#eldurret,#goblin-run) .bubble{padding:0}
+:is(#eldurret,#goblin-run) .bubble img{object-fit:cover}
 .games p{margin:22px 0 24px;max-width:36ch;font-size:1.25rem;line-height:1.45;text-wrap:pretty}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:6px;background:var(--sun);color:#231500;font-weight:700;text-decoration:none}

@@ -32,12 +32,24 @@ document.querySelectorAll('.strip').forEach(strip => {
 
 /* Filter: each game lists where it runs in data-where. */
 const games = [...document.querySelectorAll('.games li')];
-document.querySelectorAll('.seg input').forEach(r => {
+document.querySelectorAll('[name=where]').forEach(r => {
   const fits = li => !r.value || li.dataset.where.split(' ').includes(r.value);
   r.nextElementSibling.append(` (${games.filter(fits).length})`);
   r.addEventListener('change', apply);
   if (r.checked) apply();                       // the browser may restore an old choice
   function apply() { games.forEach(li => { li.hidden = !fits(li); }); }
+});
+
+/* Sort: newest first is the order written in index.html, so equal dates keep that order. */
+const list = document.getElementById('games'), title = li => li.querySelector('h2 img').alt;
+const orders = {
+  date: (a, b) => b.dataset.date.localeCompare(a.dataset.date),
+  name: (a, b) => title(a).localeCompare(title(b)),
+};
+document.querySelectorAll('[name=sort]').forEach(r => {
+  const apply = () => list.append(...[...games].sort(orders[r.value]));
+  r.addEventListener('change', apply);
+  if (r.checked && r.value !== 'date') apply();
 });
 
 /* The sign: the site name in blocks, shot down with the ship from Blocks. */

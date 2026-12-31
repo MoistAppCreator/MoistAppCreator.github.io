@@ -1,0 +1,32 @@
+/* All text except the picture titles. Drawn larger than its nominal size: the letters are small for their em. */
+@font-face { font-family: "Jacquard 12"; src: url(../assets/fonts/Jacquard12-Regular.ttf) format("truetype"); font-display: block; size-adjust: 150%; }
+/* Its digits are old style, as low as small letters, so they get more size: health and damage must read at a glance. */
+@font-face { font-family: "Jacquard 12"; src: url(../assets/fonts/Jacquard12-Regular.ttf) format("truetype"); font-display: block; size-adjust: 180%; unicode-range: U+30-39; }
+*, ::before, ::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+:root { --cream: #f3e2b1; --grey: #929992; --tan: #cc8e4c; --brown: #714e34; --gold: #f7c439; --red: #ff5036; --blood: #ae3737; --green: #4dd464; --blue: #5fb7f3; --dark: #21110b; --black: #0b0605;
+  --sl: env(safe-area-inset-left, 0px); --sr: env(safe-area-inset-right, 0px); --st: env(safe-area-inset-top, 0px); --sb: env(safe-area-inset-bottom, 0px); }
+html, body { height: 100%; overflow: hidden; background: var(--black); overscroll-behavior: none; }
+body { font: 16px/20px "Jacquard 12", "Old English Text MT", serif; font-synthesis: none; color: var(--cream); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+button, input { font: inherit; color: inherit; } b, h1, h2, small, u { font: inherit; text-decoration: none; }
+button { background: none; border: 0; border-radius: 0; cursor: pointer; text-align: inherit; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+canvas { display: block; image-rendering: pixelated; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.noscript { position: absolute; inset: auto 0 45%; text-align: center; padding: 20px; }
+.ic { display: inline-block; flex: none; width: calc(var(--s) * 10px); height: calc(var(--s) * 10px); background-size: 100% 100%; background-repeat: no-repeat; image-rendering: pixelated; }
+#game { position: fixed; inset: 0; height: 100dvh; overflow: hidden; display: flex; flex-direction: column; user-select: none; -webkit-user-select: none; }
+#game :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* Sparkles for the two best qualities: four small glints that take turns. */
+.glint { position: absolute; inset: -5px; pointer-events: none; z-index: 2; }
+.glint::before, .glint::after { content: ""; position: absolute; inset: 0; --g: #fff3cf; image-rendering: pixelated;
+  background: linear-gradient(var(--g) 0 0) 2px 4px / 3px 11px, linear-gradient(var(--g) 0 0) -2px 8px / 11px 3px, linear-gradient(var(--g) 0 0) right 6px bottom 2px / 3px 11px, linear-gradient(var(--g) 0 0) right 2px bottom 6px / 11px 3px; background-repeat: no-repeat; animation: glint 1.8s steps(3) infinite; }
+.glint::after { transform: scaleX(-1); animation-delay: -.9s; }
+[data-rare="4"] .glint, .glint.r4 { --g: #ffd95e; }
+@keyframes glint { 0%, 100% { opacity: 0; } 25% { opacity: 1; } 50% { opacity: 0; } }
+
+#tip { position: fixed; z-index: 40; width: max-content; max-width: min(290px, calc(100vw - 16px)); padding: 10px 12px; background: var(--black); border: 2px solid var(--tan); color: var(--cream); pointer-events: none; }
+#tip b { color: var(--gold); } #tip p { margin-top: 4px; } #tip .how { color: #c9bd97; }
+.calm *, .calm ::before, .calm ::after { animation: none !important; transition: none !important; }
+.calm .glint::before { opacity: 1; }
