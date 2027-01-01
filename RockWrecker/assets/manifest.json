@@ -1,0 +1,1021 @@
+{
+ "models": {
+  "asteroid0": "models/asteroid0.glb",
+  "asteroid1": "models/asteroid1.glb",
+  "asteroid2": "models/asteroid2.glb",
+  "asteroid3": "models/asteroid3.glb",
+  "asteroid4": "models/asteroid4.glb",
+  "asteroid5": "models/asteroid5.glb",
+  "asteroid6": "models/asteroid6.glb",
+  "bomb": "models/bomb.glb",
+  "bridge": "models/bridge.glb",
+  "card1": "models/card1.glb",
+  "card2": "models/card2.glb",
+  "card3": "models/card3.glb",
+  "crystal1": "models/crystal1.glb",
+  "crystal2": "models/crystal2.glb",
+  "dropship": "models/dropship.glb",
+  "dummy": "models/dummy.glb",
+  "fungi": "models/fungi.glb",
+  "gem1": "models/gem1.glb",
+  "gem2": "models/gem2.glb",
+  "gem3": "models/gem3.glb",
+  "ghost": "models/ghost.glb",
+  "rings": "models/rings.glb",
+  "robot": "models/robot.glb",
+  "rock": "models/rock.glb",
+  "shell": "models/shell.glb",
+  "ship": "models/ship.glb",
+  "spike": "models/spike.glb",
+  "spook": "models/spook.glb",
+  "toadstool": "models/toadstool.glb",
+  "wall1": "models/wall1.glb",
+  "wall2": "models/wall2.glb",
+  "wall3": "models/wall3.glb",
+  "wall4": "models/wall4.glb",
+  "wall5": "models/wall5.glb",
+  "wall6": "models/wall6.glb",
+  "wall7": "models/wall7.glb"
+ },
+ "textures": {
+  "bomb": "textures/bomb.webp",
+  "bombGlow": "textures/bombGlow.webp",
+  "circle": "textures/circle.webp",
+  "cloud": "textures/cloud.webp",
+  "dummy": "textures/dummy.webp",
+  "fungi": "textures/fungi.webp",
+  "fx": "textures/fx.webp",
+  "ghost": "textures/ghost.webp",
+  "glow1": "textures/glow1.webp",
+  "minis": "textures/minis.webp",
+  "nebula": "textures/nebula.webp",
+  "orb": "textures/orb.webp",
+  "ray": "textures/ray.webp",
+  "ring": "textures/ring.webp",
+  "rings": "textures/rings.webp",
+  "robot0": "textures/robot0.webp",
+  "robot0Glow": "textures/robot0Glow.webp",
+  "robot1": "textures/robot1.webp",
+  "robot1Glow": "textures/robot1Glow.webp",
+  "robot2": "textures/robot2.webp",
+  "robot2Glow": "textures/robot2Glow.webp",
+  "scifi": "textures/scifi.webp",
+  "scifiGlow": "textures/scifiGlow.webp",
+  "scifiShip": "textures/scifiShip.webp",
+  "shell": "textures/shell.webp",
+  "sky": "textures/sky.webp",
+  "spike": "textures/spike.webp",
+  "spook": "textures/spook.webp",
+  "spookGlow": "textures/spookGlow.webp",
+  "toadstool": "textures/toadstool.webp"
+ },
+ "sprites": {
+  "Assassinskill_14_nobg": "sprites/Assassinskill_14_nobg.webp",
+  "Assassinskill_16_nobg": "sprites/Assassinskill_16_nobg.webp",
+  "Assassinskill_26_nobg": "sprites/Assassinskill_26_nobg.webp",
+  "Assassinskill_29_nobg": "sprites/Assassinskill_29_nobg.webp",
+  "Engineerskill_01_nobg": "sprites/Engineerskill_01_nobg.webp",
+  "Engineerskill_10_nobg": "sprites/Engineerskill_10_nobg.webp",
+  "Engineerskill_11_nobg": "sprites/Engineerskill_11_nobg.webp",
+  "Engineerskill_12_nobg": "sprites/Engineerskill_12_nobg.webp",
+  "Engineerskill_13_nobg": "sprites/Engineerskill_13_nobg.webp",
+  "Engineerskill_14_nobg": "sprites/Engineerskill_14_nobg.webp",
+  "Engineerskill_15_nobg": "sprites/Engineerskill_15_nobg.webp",
+  "Engineerskill_17_nobg": "sprites/Engineerskill_17_nobg.webp",
+  "Engineerskill_18_nobg": "sprites/Engineerskill_18_nobg.webp",
+  "Engineerskill_19_nobg": "sprites/Engineerskill_19_nobg.webp",
+  "Engineerskill_20_nobg": "sprites/Engineerskill_20_nobg.webp",
+  "Engineerskill_21_nobg": "sprites/Engineerskill_21_nobg.webp",
+  "Engineerskill_22_nobg": "sprites/Engineerskill_22_nobg.webp",
+  "Engineerskill_23_nobg": "sprites/Engineerskill_23_nobg.webp",
+  "Engineerskill_24_nobg": "sprites/Engineerskill_24_nobg.webp",
+  "Engineerskill_25_nobg": "sprites/Engineerskill_25_nobg.webp",
+  "Engineerskill_26_nobg": "sprites/Engineerskill_26_nobg.webp",
+  "Engineerskill_27_nobg": "sprites/Engineerskill_27_nobg.webp",
+  "Engineerskill_28_nobg": "sprites/Engineerskill_28_nobg.webp",
+  "Engineerskill_31_nobg": "sprites/Engineerskill_31_nobg.webp",
+  "Engineerskill_32_nobg": "sprites/Engineerskill_32_nobg.webp",
+  "Engineerskill_35_nobg": "sprites/Engineerskill_35_nobg.webp",
+  "Engineerskill_36_nobg": "sprites/Engineerskill_36_nobg.webp",
+  "Engineerskill_37_nobg": "sprites/Engineerskill_37_nobg.webp",
+  "Engineerskill_38_nobg": "sprites/Engineerskill_38_nobg.webp",
+  "Engineerskill_40_nobg": "sprites/Engineerskill_40_nobg.webp",
+  "Engineerskill_41_nobg": "sprites/Engineerskill_41_nobg.webp",
+  "Engineerskill_42_nobg": "sprites/Engineerskill_42_nobg.webp",
+  "Engineerskill_43_nobg": "sprites/Engineerskill_43_nobg.webp",
+  "Engineerskill_46_nobg": "sprites/Engineerskill_46_nobg.webp",
+  "Engineerskill_47_nobg": "sprites/Engineerskill_47_nobg.webp",
+  "Engineerskill_48_nobg": "sprites/Engineerskill_48_nobg.webp",
+  "Engineerskill_49_nobg": "sprites/Engineerskill_49_nobg.webp",
+  "Engineerskill_50_nobg": "sprites/Engineerskill_50_nobg.webp",
+  "GameIcon": "sprites/GameIcon.webp",
+  "Mageskill_20_nobg": "sprites/Mageskill_20_nobg.webp",
+  "Mining_40_great_yellow_crystal": "sprites/Mining_40_great_yellow_crystal.webp",
+  "Mining_42_great_red_crystal": "sprites/Mining_42_great_red_crystal.webp",
+  "Mining_43_great_purple_crystal": "sprites/Mining_43_great_purple_crystal.webp",
+  "Mining_50_great_white_crystal": "sprites/Mining_50_great_white_crystal.webp",
+  "ROCK": "sprites/ROCK.webp",
+  "Res_03": "sprites/Res_03.webp",
+  "Res_26": "sprites/Res_26.webp",
+  "Res_28": "sprites/Res_28.webp",
+  "Res_30": "sprites/Res_30.webp",
+  "Wrecker": "sprites/Wrecker.webp",
+  "blueskin": "sprites/blueskin.webp",
+  "coal": "sprites/coal.webp",
+  "dronebutton": "sprites/dronebutton.webp",
+  "fuelbutton": "sprites/fuelbutton.webp",
+  "greenskin": "sprites/greenskin.webp",
+  "holoBG": "sprites/holoBG.webp",
+  "holobeam": "sprites/holobeam.webp",
+  "holobeam2": "sprites/holobeam2.webp",
+  "holoborder": "sprites/holoborder.webp",
+  "holocorner": "sprites/holocorner.webp",
+  "holodicons": "sprites/holodicons.webp",
+  "holohex": "sprites/holohex.webp",
+  "holohexbordery": "sprites/holohexbordery.webp",
+  "holotrap": "sprites/holotrap.webp",
+  "holotrapborder": "sprites/holotrapborder.webp",
+  "redskin": "sprites/redskin.webp",
+  "scnTransBG": "sprites/scnTransBG.webp",
+  "favicon": "sprites/favicon.png",
+  "diamond": "sprites/Mining_50_great_white_crystal.webp",
+  "topaz": "sprites/Res_28.webp",
+  "ruby": "sprites/Res_30.webp"
+ },
+ "sounds": {
+  "Game_Bomb": {
+   "url": "audio/Game_Bomb.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_DropshipLand": {
+   "url": "audio/Game_DropshipLand.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_DropshipLaunch": {
+   "url": "audio/Game_DropshipLaunch.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_EnemySpawn": {
+   "url": "audio/Game_EnemySpawn.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_LevelLose": {
+   "url": "audio/Game_LevelLose.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_LevelWin": {
+   "url": "audio/Game_LevelWin.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_PlayerDeath": {
+   "url": "audio/Game_PlayerDeath.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Prize1": {
+   "url": "audio/Game_Prize_1.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Prize2": {
+   "url": "audio/Game_Prize_2.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Prize3": {
+   "url": "audio/Game_Prize_3.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_PrizePick": {
+   "url": "audio/Game_PrizePick.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_PrizeOpen": {
+   "url": "audio/Game_PrizeOpen.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_RockPop": {
+   "url": "audio/Game_RockPop.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_RockSwap": {
+   "url": "audio/Game_RockSwap.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_TimesUp": {
+   "url": "audio/Game_TimesUp.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ShieldOff": {
+   "url": "audio/Item_ShieldOFf.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ShieldOn": {
+   "url": "audio/Item_ShieldOn.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Announce": {
+   "url": "audio/UI_Announce.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Click": {
+   "url": "audio/UI_Click.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ClickOff": {
+   "url": "audio/UI_Click.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 0.5,
+   "tag": 1
+  },
+  "Game_Collect": {
+   "url": "audio/UI_Collect.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_CrystalGlow": {
+   "url": "audio/UI_Crystal_Glow.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 0.5,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Loading": {
+   "url": "audio/UI_Loading.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Correct": {
+   "url": "audio/UI_Right.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Warn": {
+   "url": "audio/Game_Warn.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Incorrect": {
+   "url": "audio/UI_Wrong.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ShipIn": {
+   "url": "audio/UI_Ship_In.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ShipOut": {
+   "url": "audio/UI_Ship_Out.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_Whoosh": {
+   "url": "audio/Game_Woosh.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Music_Level1": {
+   "url": "audio/Music_Level1.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_Level2": {
+   "url": "audio/Music_Level2.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_Level3": {
+   "url": "audio/Music_Level3.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_Level4": {
+   "url": "audio/Music_Level4.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_Level5": {
+   "url": "audio/Music_Level5.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_MenuLoop": {
+   "url": "audio/Music_MenuLoop.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_Select1": {
+   "url": "audio/Music_Select1.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Music_Select2": {
+   "url": "audio/Music_Select2.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  },
+  "Game_ScoreUpShort": {
+   "url": "audio/Game_ScoreUpShort.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ScoreUpLong": {
+   "url": "audio/Game_ScoreUpLong.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_FootStep": {
+   "url": "audio/Game_FootStep.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ScoreUpShort1": {
+   "url": "audio/Game_ScoreUpShort2.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ScoreUpShort2": {
+   "url": "audio/Game_ScoreUpShort2.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ScoreUpShort3": {
+   "url": "audio/Game_ScoreUpShort2.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ScoreUpShort4": {
+   "url": "audio/Game_ScoreUpShort2.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_ScoreUpShort5": {
+   "url": "audio/Game_ScoreUpShort2.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Game_SecretDoor": {
+   "url": "audio/Game_SecretDoorOpen.mp3",
+   "loop": false,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Baa": {
+   "url": "audio/Sheep_baa_1.mp3",
+   "loop": false,
+   "randomPitch": true,
+   "volume": 1,
+   "rate": 1,
+   "tag": 1
+  },
+  "Music_Select3": {
+   "url": "audio/Music_Select3.mp3",
+   "loop": true,
+   "randomPitch": false,
+   "volume": 1,
+   "rate": 1,
+   "tag": 0
+  }
+ },
+ "clips": {
+  "bomb": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "dummy": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "fungi": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "ghost": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "robot": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "shell": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "spike": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "spook": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ],
+  "toadstool": [
+   "idle",
+   "run",
+   "attack",
+   "die"
+  ]
+ },
+ "size": {
+  "asteroid0": {
+   "min": [
+    -124.5337,
+    -123.7201,
+    -124.2515
+   ],
+   "max": [
+    124.5365,
+    124.3125,
+    123.0498
+   ]
+  },
+  "asteroid1": {
+   "min": [
+    -126.5073,
+    -129.6386,
+    -128.6794
+   ],
+   "max": [
+    127.2476,
+    124.4094,
+    124.9408
+   ]
+  },
+  "asteroid2": {
+   "min": [
+    -124.5337,
+    -127.797,
+    -124.5365
+   ],
+   "max": [
+    129.4586,
+    124.3899,
+    124.5489
+   ]
+  },
+  "asteroid3": {
+   "min": [
+    -123.0787,
+    -123.0686,
+    -124.3956
+   ],
+   "max": [
+    122.8958,
+    126.6978,
+    123.819
+   ]
+  },
+  "asteroid4": {
+   "min": [
+    -136.3569,
+    -128.6191,
+    -133.2711
+   ],
+   "max": [
+    125.8437,
+    132.7124,
+    133.3417
+   ]
+  },
+  "asteroid5": {
+   "min": [
+    -124.0422,
+    -123.9533,
+    -124.5365
+   ],
+   "max": [
+    124.2901,
+    124.3899,
+    124.4024
+   ]
+  },
+  "asteroid6": {
+   "min": [
+    -128.5649,
+    -131.7296,
+    -132.7062
+   ],
+   "max": [
+    137.4261,
+    140.1479,
+    132.3737
+   ]
+  },
+  "bomb": {
+   "min": [
+    -0.3881,
+    0.4918,
+    -0.4039
+   ],
+   "max": [
+    0.3881,
+    1.4803,
+    0.3679
+   ]
+  },
+  "bridge": {
+   "min": [
+    -1.5153,
+    -1.2667,
+    -5.7995
+   ],
+   "max": [
+    16.5153,
+    4.4654,
+    15.2355
+   ]
+  },
+  "card1": {
+   "min": [
+    -0.0532,
+    -0.0176,
+    -0.0333
+   ],
+   "max": [
+    0.2445,
+    0.3683,
+    0.0333
+   ]
+  },
+  "card2": {
+   "min": [
+    0,
+    -0.0176,
+    -0.0281
+   ],
+   "max": [
+    0.2445,
+    0.3683,
+    0.0281
+   ]
+  },
+  "card3": {
+   "min": [
+    0,
+    -0.0176,
+    -0.0281
+   ],
+   "max": [
+    0.2445,
+    0.3683,
+    0.0281
+   ]
+  },
+  "crystal1": {
+   "min": [
+    -0.2581,
+    -0.1128,
+    -0.2879
+   ],
+   "max": [
+    0.3043,
+    0.6898,
+    0.2885
+   ]
+  },
+  "crystal2": {
+   "min": [
+    -0.1056,
+    0,
+    -0.1111
+   ],
+   "max": [
+    0.1056,
+    0.5922,
+    0.1111
+   ]
+  },
+  "dropship": {
+   "min": [
+    -2.4985,
+    -2.4372,
+    -6.5309
+   ],
+   "max": [
+    2.4985,
+    2.4372,
+    6.5309
+   ]
+  },
+  "dummy": {
+   "min": [
+    -0.8778,
+    0.0008,
+    -0.3599
+   ],
+   "max": [
+    0.8778,
+    2.2402,
+    0.608
+   ]
+  },
+  "fungi": {
+   "min": [
+    -0.5811,
+    0.004,
+    -0.4816
+   ],
+   "max": [
+    0.5811,
+    1.0587,
+    0.2996
+   ]
+  },
+  "gem1": {
+   "min": [
+    -0.0671,
+    0,
+    -0.0627
+   ],
+   "max": [
+    0.0671,
+    0.0663,
+    0.0627
+   ]
+  },
+  "gem2": {
+   "min": [
+    -0.0501,
+    0,
+    -0.0508
+   ],
+   "max": [
+    0.0501,
+    0.1066,
+    0.0508
+   ]
+  },
+  "gem3": {
+   "min": [
+    -0.0716,
+    0,
+    -0.0499
+   ],
+   "max": [
+    0.0716,
+    0.0506,
+    0.0499
+   ]
+  },
+  "ghost": {
+   "min": [
+    -0.4144,
+    0.3154,
+    -0.5177
+   ],
+   "max": [
+    0.4144,
+    1.2546,
+    0.4272
+   ]
+  },
+  "rings": {
+   "min": [
+    -0.1035,
+    -0.0019,
+    -0.1035
+   ],
+   "max": [
+    0.1035,
+    0.001,
+    0.1035
+   ]
+  },
+  "robot": {
+   "min": [
+    -0.712,
+    0,
+    -0.451
+   ],
+   "max": [
+    0.712,
+    1.4087,
+    1.1027
+   ]
+  },
+  "rock": {
+   "min": [
+    -0.9132,
+    0,
+    -0.9784
+   ],
+   "max": [
+    0.9132,
+    2.2417,
+    0.9784
+   ]
+  },
+  "shell": {
+   "min": [
+    -0.3627,
+    -0.0052,
+    -0.3776
+   ],
+   "max": [
+    0.375,
+    0.7005,
+    0.3081
+   ]
+  },
+  "ship": {
+   "min": [
+    -24.2007,
+    -22.4901,
+    -68.6421
+   ],
+   "max": [
+    24.2887,
+    22.4901,
+    68.6421
+   ]
+  },
+  "spike": {
+   "min": [
+    -0.6175,
+    -0.0025,
+    -0.6248
+   ],
+   "max": [
+    0.6106,
+    0.8539,
+    0.7638
+   ]
+  },
+  "spook": {
+   "min": [
+    -0.6805,
+    0.3548,
+    -0.7491
+   ],
+   "max": [
+    0.6805,
+    1.4369,
+    0.416
+   ]
+  },
+  "toadstool": {
+   "min": [
+    -1.0051,
+    0,
+    -0.5232
+   ],
+   "max": [
+    1.0051,
+    1.7962,
+    0.5656
+   ]
+  },
+  "wall1": {
+   "min": [
+    -2.7313,
+    0,
+    -1.8637
+   ],
+   "max": [
+    2.7313,
+    3.829,
+    1.8637
+   ]
+  },
+  "wall2": {
+   "min": [
+    -2.7679,
+    0,
+    -1.8878
+   ],
+   "max": [
+    2.7679,
+    3.1757,
+    1.8878
+   ]
+  },
+  "wall3": {
+   "min": [
+    -2.9577,
+    0,
+    -2.9601
+   ],
+   "max": [
+    2.9578,
+    5.946,
+    2.9601
+   ]
+  },
+  "wall4": {
+   "min": [
+    -2.4738,
+    0,
+    -2.2205
+   ],
+   "max": [
+    2.4738,
+    5.1771,
+    2.2205
+   ]
+  },
+  "wall5": {
+   "min": [
+    -4.6888,
+    0,
+    -4.0273
+   ],
+   "max": [
+    4.6888,
+    5.7261,
+    4.0273
+   ]
+  },
+  "wall6": {
+   "min": [
+    -2.9657,
+    0,
+    -3.0293
+   ],
+   "max": [
+    2.9657,
+    4.0058,
+    3.0293
+   ]
+  },
+  "wall7": {
+   "min": [
+    -5.9695,
+    0,
+    -2.6852
+   ],
+   "max": [
+    5.9695,
+    10.4179,
+    2.6852
+   ]
+  }
+ }
+}
