@@ -35,7 +35,7 @@ The source is in the `web/` folder of the Rock_Wrecker repository.
 - It is listed under both Browser and Windows, because the original Windows game is still on Steam and itch.io.
 - Its date is still the original release, 2022-07-14, so it sits between Eldurret and Drain Dream. To count the browser version as new, change `data-date` and move the entry up the list.
 - Combos, the crunch battery and many upgrades exist only in the browser version. Don't promise them for the Windows one. The YouTube trailer shows the original.
-- Images that replaced older ones have `?v=2` in the entry. Raise it when replacing them again.
+- Images that replaced older ones have `?v=2` in the entry; the logo, clip, poster and promo thumbnail have `?v=3`. Raise it when replacing them again.
 - The game needs WebGL 2, loads nothing from other sites and saves progress in `localStorage` under `rockwrecker.save`.
 - These notes are in both repositories: `README.md` of the site and `web/README.md` of the game. Change both together.
 
