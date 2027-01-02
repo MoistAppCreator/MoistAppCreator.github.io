@@ -1,25 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Strat and Match | Moist Apps</title>
-  <link rel="icon" href="../moistapps_icon.png" type="image/png">
-  <link rel="stylesheet" href="TemplateData/style.css">
-  <script src="TemplateData/UnityProgress.js"></script>
-  <link rel="stylesheet" href="../assets/site/play.css">
-  <script src="Build/UnityLoader.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Strat and Match</title>
+<meta name="description" content="Match resources to build an army, then lead it into battle. Three castles, endless waves.">
+<link rel="icon" href="assets/ui/StoneGuy_0.png">
+<link rel="stylesheet" href="css/game.css">
+<link rel="stylesheet" href="css/options.css">
+<script src="splash/splash.js"></script>
 </head>
-<body style="--r:16/9">
-<nav class="playbar" aria-label="Main">
-  <a href="../index.html">All games</a>
-  <h1 class="name">Strat and Match</h1>
-  <button type="button" id="full">Fullscreen</button>
-</nav>
-<main class="webgl-content stage"><div id="unityContainer"></div></main>
-<script>
-  const game = UnityLoader.instantiate("unityContainer", "Build/StratandMatch.json", { onProgress: UnityProgress });
-  document.getElementById("full").onclick = () => game.SetFullscreen(1);
-</script>
+<body>
+<div id="stage">
+  <canvas id="view" aria-label="Strat and Match game"></canvas>
+  <div id="ui"></div>
+</div>
+<noscript>Strat and Match needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
