@@ -18,7 +18,7 @@ Game folders keep their names so that old links and store pages still work.
 
 1. Put the game in its own folder.
 2. Add a logo to `assets/site/logos/` and a 16:9 preview to `assets/site/previews/`.
-3. Copy one `<li>` in `index.html` and change its links, text and `data-where` (`browser`, `windows` or both). Set `data-date` to the release date and place it so the list stays newest first: the order in the file is the "Newest first" order.
+3. Copy one `<li>` in `index.html` and change its links, text and `data-where` (`browser`, `windows` or both). Set `data-date` to the release date, write the same date in the `Original Release Date` line, and place it so the list stays newest first: the order in the file is the "Newest first" order.
 
 To add screenshots, put them in `assets/site/shots/<game>/` with a 240 px tall `-thumb` copy of each, then copy a `.media` block from `index.html`. Keep the promo as the first button.
 
