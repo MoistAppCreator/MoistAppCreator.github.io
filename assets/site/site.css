@@ -48,9 +48,8 @@ fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px;padding:0}
 .bubble img{width:100%;height:100%;min-height:0;object-fit:contain}
 #floatily{--bubble:#d9f3fb}
 #drain-dream{--bubble:#8fdcf5}
-#strat-and-match{--bubble:#b9d99a}
-:is(#eldurret,#goblin-run) .bubble{padding:0}
-:is(#eldurret,#goblin-run) .bubble img{object-fit:cover}
+:is(#eldurret,#goblin-run,#strat-and-match) .bubble{padding:0}
+:is(#eldurret,#goblin-run,#strat-and-match) .bubble img{object-fit:cover}
 .games p{margin:22px 0 24px;max-width:36ch;font-size:1.25rem;line-height:1.45;text-wrap:pretty}
 .games p.date{margin:-14px 0 24px;font-size:1rem}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
